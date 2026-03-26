@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>星辰占卜屋 - 探索你的今日運勢</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>✨ 星辰占卜屋 ✨</h1>
+            <p class="subtitle">閉上雙眼，誠心默念你的問題，然後觸碰水晶球...</p>
+        </header>
+
+        <main>
+            <div id="divination-area">
+                <div class="crystal-ball-container" id="ball-trigger">
+                    <div class="crystal-ball">
+                        <div class="reflection"></div>
+                    </div>
+                    <div class="base"></div>
+                </div>
+                <button id="draw-btn">開啟今日運勢</button>
+            </div>
+
+            <div id="result-area" class="hidden">
+                <div class="result-card">
+                    <h2 id="fortune-type">運勢類型</h2>
+                    <hr>
+                    <div class="fortune-details">
+                        <p><strong>💼 工作：</strong><span id="work-desc"></span></p>
+                        <p><strong>📖 學業：</strong><span id="study-desc"></span></p>
+                        <p><strong>❤️ 愛情：</strong><span id="love-desc"></span></p>
+                        <p><strong>💰 金錢：</strong><span id="money-desc"></span></p>
+                    </div>
+                    <p id="closing-quote" class="quote"></p>
+                    <button id="reset-btn">再占卜一次</button>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
